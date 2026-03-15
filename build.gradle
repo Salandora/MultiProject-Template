@@ -1,0 +1,4 @@
+plugins {
+    id 'fabric-loom' version "${fabric_loom}" apply false
+    id 'net.neoforged.moddev' version "${neoforged_moddev}" apply false
+}

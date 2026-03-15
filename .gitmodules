@@ -1,0 +1,3 @@
+[submodule "modules/ProjectA"]
+	path = modules/ProjectA
+	url = git@github.com:Salandora/MultiLoader-Template.git
