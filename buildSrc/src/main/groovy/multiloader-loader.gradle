@@ -14,9 +14,6 @@ configurations {
 dependencies {
     def path = "${project.parent.path}:common" // Get the correct path, even if we are in a multiproject setup
     compileOnly(project(path: path)) {
-        capabilities {
-            requireCapability "$group:$mod_id"
-        }
         def loaderAttribute = Attribute.of('io.github.mcgradleconventions.loader', String)
         attributes {
             attribute(loaderAttribute, 'common')

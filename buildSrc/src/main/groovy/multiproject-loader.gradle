@@ -50,7 +50,7 @@ dependencies {
     rootProject.subprojects.each {
         if (it.path.startsWith(":modules")) {
             if (isFabric && it.path.endsWith(":fabric")) {
-                implementation(project(path: "${it.path}", configuration: 'namedElements'))
+                implementation(it)
             } else if (isNeoforge && it.path.endsWith(":neoforge")) {
                 implementation(it)
             }

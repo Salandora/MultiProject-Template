@@ -8,12 +8,9 @@ dependencies {
 }
 
 neoForge {
+    // Specify the version of NeoForge to use.
     version = neo_version
-    // Automatically enable neoforge AccessTransformers if the file exists
-    parchment {
-        minecraftVersion = parchment_minecraft
-        mappingsVersion = parchment_version
-    }
+
     runs {
         configureEach {
             ideName = "NeoForge ${it.name.capitalize()} (${project.path})" // Unify the run config names with fabric
