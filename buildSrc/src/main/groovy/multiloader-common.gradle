@@ -94,19 +94,19 @@ processResources {
     var expandProps = [
             'version'                      : project.version,
             'group'                        : project.group, //Else we target the task's group.
+            'java_version'                 : project.java_version,
             'minecraft_version'            : project.minecraft_version,
             'minecraft_version_range'      : project.minecraft_version_range,
-            'fabric_version'               : project.fabric_version,
-            'fabric_loader_version'        : project.fabric_loader_version,
             'mod_name'                     : project.mod_name,
             'mod_author'                   : project.mod_author,
             'mod_id'                       : project.mod_id,
             'license'                      : project.mod_license,
             'description'                  : project.mod_description,
-            'neoforge_version'             : project.neoforge_version,
-            'neoforge_loader_version_range': project.neoforge_loader_version_range,
             'credits'                      : project.mod_credits,
-            'java_version'                 : project.java_version
+            'fabric_api_version'           : project.fabric_api_version,
+            'fabric_loader_version'        : project.loader_version,
+            'neo_version'                  : project.neo_version,
+            'neo_loader_version_range'     : project.neo_loader_version_range,
     ]
 
     var jsonExpandProps = expandProps.collectEntries {

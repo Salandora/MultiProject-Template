@@ -8,7 +8,7 @@ dependencies {
 }
 
 neoForge {
-    version = neoforge_version
+    version = neo_version
     // Automatically enable neoforge AccessTransformers if the file exists
     parchment {
         minecraftVersion = parchment_minecraft
